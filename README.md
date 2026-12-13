@@ -187,8 +187,6 @@ The application incorporates several technical considerations:
 
 ## 8. Current Project Scope
 
-The current version is designed as a hackathon demonstration with fictional sample data.
-
 It demonstrates the main EventConnect experience, including:
 
 - Event discovery and participation.
